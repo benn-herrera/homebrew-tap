@@ -23,7 +23,7 @@ tap-formula-valid:
 #copy these recipes to your justfile and scripts/tap-repo.sh in the host project
 # HOSTED_TAP_DIR := "homebrew-tap"
 # TAP_FORMULA := "your-project-tap-formula
-# [doc("set up the sibling Homebrew tap clone at homebrew-tap/ - can't be used directly from here (chicken and egg")]
+# [doc("set up the sibling Homebrew tap clone at homebrew-tap/ - can't be used directly from here (chicken and egg)")]
 # tap-repo:
 #   @TAP_DIR="{{HOSTED_TAP_DIR}}" your-scripts-dir/tap-repo.sh
 # [doc("LIVE; NEEDS the tap clone, a pushed release: set the tap formula's v<version> tarball and sha256 and commit it there")]
