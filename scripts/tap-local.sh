@@ -55,4 +55,4 @@ scratch_tap="local/${TAP_FORMULA}-dev"
 scratch_dir="$(brew --repository "${scratch_tap}")"
 [[ -d "${scratch_dir}" ]] || brew tap-new --no-git "${scratch_tap}"
 cp "${formula}" "${scratch_dir}/Formula/${TAP_FORMULA}.rb"
-brew install --formula "${scratch_tap}/${TAP_FORMULA}"
+brew install --formula "${scratch_tap}/${TAP_FORMULA}" -y
