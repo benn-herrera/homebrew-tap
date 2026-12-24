@@ -4,8 +4,8 @@ class Devpro < Formula
   # Developer Keyoxide: https://keyoxide.org/wkd/benn@bennherrera.dev
   desc "Product-grade AI-assisted development process"
   homepage "https://github.com/benn-herrera/devpro"
-  url "https://github.com/benn-herrera/devpro/archive/refs/tags/v0.21.0.tar.gz"
-  sha256 "b31cf4fab51151d3987158c8123122525e9d3dda36459e4ce90b5dc952cf2bdd"
+  url "https://github.com/benn-herrera/devpro/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "d584e09d98a16cb3e99290c4ec97f9c4b35b77bead032f7f3607242e9859b0e6"
   license "MIT"
   head "https://github.com/benn-herrera/devpro.git", branch: "main"
 
