@@ -13,6 +13,11 @@ tap-update: tap-formula-valid
 tap-local: tap-formula-valid
   TAP_FORMULA="{{TAP_FORMULA}}" "{{SCRIPTS_DIR}}"/tap-local.sh
 
+# add invocation to your justfile with TAP_FORMULA assigned on the command line
+[doc("LIVE; NEEDS brew; DESTRUCTIVE to this machine's brew install of {{TAP_FORMULA}}: reinstall it from the public tap benn-herrera/tap, removing the scratch tap tap-local made")]
+tap-public: tap-formula-valid
+  TAP_FORMULA="{{TAP_FORMULA}}" "{{SCRIPTS_DIR}}"/tap-public.sh
+
 [private]
 tap-formula-valid:
   @[[ -f "{{SCRIPTS_DIR}}/../Formula/{{TAP_FORMULA}}.rb" ]] || { \
@@ -33,3 +38,7 @@ tap-formula-valid:
 # [doc("LIVE; NEEDS brew and the tap clone; DESTRUCTIVE to this machine's brew install of devpro: reinstall it from a scratch formula over a tarball of the working tree's tracked files")]
 # tap-local:
 #   @just --justfile "{{HOSTED_TAP_DIR}}/scripts/justfile" TAP_FORMULA={{TAP_FORMULA}} tap-local
+#
+# [doc("LIVE; NEEDS brew; DESTRUCTIVE to this machine's brew install of devpro: reinstall it from the public tap benn-herrera/tap, removing the scratch tap tap-local made")]
+# tap-public:
+#   @just --justfile "{{HOSTED_TAP_DIR}}/scripts/justfile" TAP_FORMULA={{TAP_FORMULA}} tap-public
